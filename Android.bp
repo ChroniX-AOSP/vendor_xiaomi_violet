@@ -3012,7 +3012,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libshoebox",
+    name: "libshoebox32",
+    stem: "libshoebox",
     owner: "xiaomi",
     strip: {
         none: true,
